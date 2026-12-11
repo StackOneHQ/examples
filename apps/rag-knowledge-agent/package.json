@@ -61,8 +61,8 @@
       "js-yaml": "^4.3.2"
     },
     "undici": "^8.14.1",
-    "react-pdf": {
-      "pdfjs-dist": "6.2.108"
+    "@llamaindex/pdf-viewer": {
+      "react-pdf": "11.1.0"
     }
   }
 }
