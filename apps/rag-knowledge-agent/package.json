@@ -20,7 +20,7 @@
     "@llamaindex/chat-ui": "^0.6.1",
     "@llamaindex/core": "0.6.22",
     "@llamaindex/env": "0.1.30",
-    "@llamaindex/openai": "^0.1.61",
+    "@llamaindex/openai": "^0.4.22",
     "@stackone/ai": "^2.3.0",
     "@stackone/file-picker": "^0.7.0",
     "@stackone/react-hub": "^1.1.1",
@@ -59,6 +59,10 @@
   "overrides": {
     "@mdxeditor/editor": {
       "js-yaml": "^4.3.2"
+    },
+    "undici": "^8.14.1",
+    "react-pdf": {
+      "pdfjs-dist": "6.2.108"
     }
   }
 }
