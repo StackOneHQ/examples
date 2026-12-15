@@ -63,6 +63,7 @@
     "undici": "^8.14.1",
     "@llamaindex/pdf-viewer": {
       "react-pdf": "11.1.0"
-    }
+    },
+    "katex": "^0.18.2"
   }
 }
