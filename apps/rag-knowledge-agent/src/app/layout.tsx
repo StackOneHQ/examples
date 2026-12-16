@@ -6,6 +6,8 @@ import 'bootstrap-icons/font/bootstrap-icons.css'
 import '@llamaindex/chat-ui/styles/markdown.css'
 import '@llamaindex/chat-ui/styles/pdf.css'
 import '@llamaindex/chat-ui/styles/editor.css'
+// The chat UI bundles KaTeX 0.16 styles. Load the stylesheet for the overridden renderer last.
+import 'katex/dist/katex.min.css'
 import '@/lib/suppress-antd-warnings'
 import { Providers } from '@/components/Providers'
 
